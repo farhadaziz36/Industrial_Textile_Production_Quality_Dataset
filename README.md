@@ -1,3 +1,5 @@
+Original Creator of Dataset : https://www.kaggle.com/texmar1228
+
 About the Dataset: 
 
 This dataset was developed for academic research on the early detection of defects in textile wet manufacturing processes using machine learning.
