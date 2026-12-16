@@ -1,3 +1,4 @@
+import streamlit as st
 import pandas as pd
 import matplotlib.pyplot as plt
 import seaborn as sns
@@ -296,5 +297,5 @@ plt.savefig("chart8_maintenance_defects.png")
 plt.show()
 
 st.pyplot(plt.gcf())
-import streamlit as st
+
 st.write(machine_output.round(2))
