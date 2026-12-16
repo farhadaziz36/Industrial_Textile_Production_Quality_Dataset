@@ -294,3 +294,7 @@ plt.ylabel("Defect Ratio")
 plt.tight_layout()
 plt.savefig("chart8_maintenance_defects.png")
 plt.show()
+
+st.pyplot(plt.gcf())
+import streamlit as st
+st.write(machine_output.round(2))
